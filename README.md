@@ -1,4 +1,4 @@
-# amazon
+# cost_map
 
 :heart: me some DiscordBotCreator. Go to https://DiscordBotCreator.muan.co/
 
